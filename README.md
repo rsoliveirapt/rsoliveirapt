@@ -21,10 +21,10 @@
 
 ## Ricardo Oliveira
 
-**Web Designer & Full-Stack Developer @ [rsoliveira.pt](https://rsoliveira.pt)**  
+**Digital Crafter @ [rsoliveira.pt](https://rsoliveira.pt)**  
 **Project & Grant Support @ [CICECO — University of Aveiro](https://www.ciceco.ua.pt/)** (Aveiro, Portugal)
 
-I am a **Web Designer, Full-Stack Developer, and Digital Creator** specializing in **modern web applications, UI/UX design, and brand identity**. Based in Aveiro, Portugal, I bridge design craft and software engineering to build clean, practical products and internal management tools that actually work.
+I am a **Digital Crafter** specializing in **modern web applications, UI/UX design, and brand identity**. Based in Aveiro, Portugal, I bridge design craft and software engineering to build clean, practical products and internal management tools that actually work.
 
 My current work focuses on:
 
