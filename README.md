@@ -19,16 +19,19 @@
 
 ---
 
-## About me
+## Ricardo Oliveira
 
-> I'm Ricardo — a web designer and full-stack developer who obsesses over clean code, sharp design, great UX, and shipping products that actually work.
->
-> I bridge brand identity and engineering: from pixel-perfect interfaces to the backend systems that power them.
+**Web Designer & Full-Stack Developer @ [rsoliveira.pt](https://rsoliveira.pt)**  
+**Project & Grant Support @ [CICECO — University of Aveiro](https://www.ciceco.ua.pt/)** (Aveiro, Portugal)
 
-> Currently building web applications & digital experiences
-> Based in Portugal
-> Focused on design, performance & great user experience
-> Open to freelance projects and collaborations
+I am a **Web Designer, Full-Stack Developer, and Digital Creator** specializing in **modern web applications, UI/UX design, and brand identity**. Based in Aveiro, Portugal, I bridge design craft and software engineering to build clean, practical products and internal management tools that actually work.
+
+My current work focuses on:
+
+- **Full-Stack Web Apps:** Building fast, maintainable platforms with Next.js, React, TypeScript, and Prisma.
+- **UI/UX & Brand Design:** Crafting visual identities, interfaces, and user-centered digital experiences.
+- **Workflow Automation:** Creating custom tools that streamline research, fellowship, and administrative workflows.
+- **Performance & Craft:** Obsessing over clean code, sharp typography, and the details that make products stand out.
 
 ---
 
