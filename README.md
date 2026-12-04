@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚══════╝ ╚═════╝ ╚══════╝╚═╝  ╚═══╝  ╚══════╝╚═╝╚═╝  ╚═╝╚═╝  ╚═╝
 ```
 
-### Web Designer & Full-Stack Developer. Building things that matter.
+### Digital Crafter
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://rsoliveira.pt)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rsoliveirapt/)
@@ -73,8 +73,3 @@ Got a project in mind? Let's talk.
 
 ---
 
-<div align="center">
-
-*rsoliveira — because details matter.*
-
-</div>
