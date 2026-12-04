@@ -12,8 +12,8 @@
 ### Web Designer & Full-Stack Developer. Building things that matter.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=About.me&logoColor=white)](https://rsoliveira.pt)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rsoliveira.pt)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rsoliveirapt/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rsoliveira.pt@gmail.com)
 
 </div>
 
@@ -55,15 +55,6 @@
 
 ---
 
-## Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| [**rsoliveira.pt**](https://rsoliveira.pt) | My personal portfolio — web design, branding & development | Design, Web |
-| *(more coming soon)* | Stay tuned | — |
-
----
-
 ## GitHub Stats
 
 <div align="center">
@@ -78,7 +69,7 @@
 
 Got a project in mind? Let's talk.
 
-[![Email](https://img.shields.io/badge/info@rsoliveira.pt-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:info@rsoliveira.pt)
+[![Email](https://img.shields.io/badge/rsoliveira.pt@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rsoliveira.pt@gmail.com)
 
 ---
 
